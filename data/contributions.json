@@ -1,7 +1,7 @@
 {
   "username": "AdityaVarmaSaripalli",
-  "fetched": "2026-12-19",
-  "total_contributions": 672,
+  "fetched": "2026-12-20",
+  "total_contributions": 668,
   "current_streak": 87,
   "longest_streak": 87,
   "best_day": {
@@ -10,41 +10,6 @@
     "count": 25
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-16",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-17",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -1862,6 +1827,11 @@
     },
     {
       "date": "2026-12-19",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-20",
       "level": 0,
       "count": 0
     }
